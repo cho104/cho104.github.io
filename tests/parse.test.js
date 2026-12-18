@@ -180,3 +180,26 @@ test('image alt text keeps apostrophes inside double quotes', () => {
   const [p] = parseReadme(md).projects;
   assert.deepEqual(p.media.map((m) => m.alt), ["Life's good.", 'Say "hi"']);
 });
+
+test('publications section parses, feeds works ordering, and labels doi.org links', () => {
+  const md = `### Publications
+1. **Visual Paper** (Conf 2026)
+   Summary.
+   <img src="img/pub/fig.png" width="160">
+   https://doi.org/10.1000/xyz
+
+2. **Text-Only Paper** (Journal, 2025)
+   Summary.
+
+### Projects
+1. **Side Project** (Lab, 2026)
+   Built something.
+`;
+  const d = parseReadme(md);
+  assert.equal(d.publications.length, 2);
+  assert.equal(d.publications[0].links[0].label, 'Paper (DOI)');
+  assert.deepEqual(
+    d.works.map((w) => w.title),
+    ['Visual Paper', 'Side Project'],
+  );
+});

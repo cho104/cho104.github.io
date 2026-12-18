@@ -65,6 +65,7 @@ export function linkLabel(url) {
   if (host === 'github.com') return 'GitHub';
   if (host === 'huggingface.co') return 'Hugging Face';
   if (/isca-archive|arxiv|aclanthology|openreview/.test(host) || /\.pdf$/i.test(u.pathname)) return 'Paper (PDF)';
+  if (host === 'doi.org') return 'Paper (DOI)';
   if (host === 'velog.io') return 'Blog post';
   if (host === 'nationalcyberscholarship.org') return 'Winners list';
   if (/notion\.(so|site|com)$/.test(host)) return 'Notion';
@@ -115,6 +116,7 @@ function sectionKey(name) {
   const n = name.toLowerCase();
   if (n.startsWith('about')) return 'about';
   if (n.startsWith('education') || n.includes('course')) return 'education';
+  if (n.startsWith('publicat')) return 'publications';
   if (n.startsWith('project')) return 'projects';
   if (n.startsWith('honor') || n.startsWith('award')) return 'honors';
   if (n.startsWith('certific')) return 'certificates';
@@ -312,6 +314,7 @@ export function parseReadme(markdown, { exists = () => false } = {}) {
       photos: about ? about.nodes.flatMap(media).filter((m) => m.kind === 'image') : [],
     },
     education: education(by('education')?.nodes || []),
+    publications: entries(by('publications')?.nodes || []),
     projects: entries(by('projects')?.nodes || []),
     honors: entries(by('honors')?.nodes || []),
     certificates: entries(by('certificates')?.nodes || []),
@@ -330,16 +333,20 @@ export function parseReadme(markdown, { exists = () => false } = {}) {
     body.map((n) => html(n)).join('');
 
   const seen = new Map();
-  for (const p of data.projects) {
+  for (const p of [...data.publications, ...data.projects]) {
     const n = seen.get(p.slug) || 0;
     seen.set(p.slug, n + 1);
     if (n) p.slug = `${p.slug}-${n + 1}`;
   }
+  data.works = [...data.publications.filter((p) => p.media.length), ...data.projects];
 
-  const groups = [data.about.photos, ...[...data.projects, ...data.honors, ...data.certificates].map((e) => e.media)];
+  const groups = [
+    data.about.photos,
+    ...[...data.publications, ...data.projects, ...data.honors, ...data.certificates].map((e) => e.media),
+  ];
   for (const list of groups) for (const m of list) if (m.kind === 'image') m.thumb = thumbOf(m.src);
   const local = (s) => s && !/^https?:/i.test(s);
-  const docs = [...data.projects, ...data.honors, ...data.certificates].flatMap((e) => e.docs);
+  const docs = [...data.publications, ...data.projects, ...data.honors, ...data.certificates].flatMap((e) => e.docs);
   for (const d of docs) d.thumb = exists(docThumb(d.src)) ? docThumb(d.src) : '';
   data.mediaFiles = [
     ...new Set(

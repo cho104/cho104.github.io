@@ -41,7 +41,8 @@ export function worksView(content, { mode, onMode }) {
   root.querySelectorAll('[data-m]').forEach((b) => b.addEventListener('click', () => onMode(b.dataset.m)));
 
   if (mode === 'index') {
-    const idx = el(`<div class="index fade-in"><p>${content.projects
+    const works = content.works || content.projects;
+    const idx = el(`<div class="index fade-in"><p>${works
       .map((p, i) => `<a href="/works/${esc(p.slug)}" data-link data-i="${i}" aria-label="${esc(p.title)}">${letters(p.title)}</a>`)
       .join(' <span class="dot ch" aria-hidden="true">·</span> ')}</p><div class="preview"></div></div>`);
     const preview = idx.querySelector('.preview');
@@ -67,7 +68,7 @@ export function worksView(content, { mode, onMode }) {
     });
     links.forEach((a, i) => {
       a.addEventListener('pointerenter', () => {
-        const p = content.projects[i];
+        const p = works[i];
         idx.classList.add('is-hovering');
         lens.on(true);
         links.forEach((b, j) => {
@@ -269,6 +270,7 @@ export function resumeBody(content, { photos: withPhotos = true } = {}) {
   return `<header class="resume-head"><h2>${esc(content.name || '')}</h2><p>${esc([content.contact.email, content.contact.github].filter(Boolean).join('  ·  '))}</p></header>
     <div class="resume-grid">
       <h3>Education</h3>${edu}
+      ${content.publications?.length ? `<h3>Publications</h3>${list(content.publications)}` : ''}
       <h3>Projects &amp; leadership</h3>${list(content.projects)}
       <h3>Honors</h3>${list(content.honors, { withDesc: false, withPhotos: true })}
       <h3>Certificates</h3>${list(content.certificates)}

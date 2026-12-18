@@ -61,7 +61,8 @@ export async function start(content) {
     String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   function caption(i) {
     const cap = document.querySelector('.works-caption');
-    const p = content.projects[i];
+    const works = content.works || content.projects;
+    const p = works[i];
     if (!cap || !p || cap.dataset.i === String(i)) return;
     cap.dataset.i = i;
     cap.innerHTML = `<span class="num">${String(i + 1).padStart(2, '0')}</span> <a href="/works/${esc(p.slug)}" data-link>${esc(p.title)}</a> <span class="org">${esc(p.org)}</span>`;
@@ -155,7 +156,8 @@ export async function start(content) {
   }
 
   function openCard(slug) {
-    const p = content.projects.find((x) => x.slug === slug);
+    const works = content.works || content.projects;
+    const p = works.find((x) => x.slug === slug);
     if (!p) {
       closeCard();
       return;
@@ -164,7 +166,7 @@ export async function start(content) {
     closeCard(true);
     card = V.projectCard(p, { onClose: () => go('/works') });
     document.body.appendChild(card);
-    const i = content.projects.indexOf(p);
+    const i = works.indexOf(p);
     world.works.goTo(i);
     card.querySelector('.card-close').focus();
   }

@@ -110,7 +110,7 @@ function backdrop(theme, renderer) {
 
 export function buildWorks({ content, theme, renderer }) {
   const scene = new THREE.Scene();
-  const projects = content.projects;
+  const projects = content.works || content.projects;
   const n = Math.max(projects.length, 1);
   const step = (PANEL_W + GAP);
   const copies = Math.max(1, Math.ceil((2 * Math.PI * 5.2) / (n * step)));

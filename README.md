@@ -6,11 +6,11 @@ chio4696@pusan.ac.kr |
 
 ### **About**
 
-I’m Chioh, a sophomore CS student at Pusan National University in Busan, South Korea.
+I’m Chioh, a sophomore CS (AI Major) student at Pusan National University in Busan, South Korea (GPA: 4.15/4.50; early graduation planned for Feb 2028) and a remote undergraduate research intern under Prof. Junsu Cho.
 
-I’m most interested in how models learn without labels, particularly contrastive and self-supervised vision models (from CLIP to DINO) and knowledge distillation, where a student learns from a teacher or its own past self. The idea I keep coming back to is that you don’t necessarily need a bigger teacher, just the right asymmetry between what the teacher and student get to see.
+My research focuses on how models learn reliable representations under limited supervision and compute—specifically why models lose fine-grained information or rely on inefficient shortcuts, and how concise structural designs can improve both representation quality and inference efficiency. Currently, I am exploring three directions: (1) structural hybridization of ConvNeXt and ViT to preserve fine-grained spatial representations in self-supervised learning, (2) closed-loop visual recaptioning and non-destructive training to recover missed visual details and mitigate multimodal shortcut learning, and (3) key-cue reasoning structures and dynamic thought merging to preserve reasoning capability and efficiency.
 
-Alongside research, I enjoy algorithmic problem solving and building applied ML projects across speech and multimodal data. As vice president of AI Developers Club, I lead the research group, give seminars, and help organize campus coding and ML events.
+Alongside research, I enjoy algorithmic problem solving (USACO Platinum) and building applied ML systems across speech, vision-language, and recommendation. As Vice President and Research Group Leader of PNU’s AI Developers Club, I lead the research group, give seminars on CLIP, DINO, and distillation, and organize campus AI competitions.
 
 Away from my desk, you can find me restoring vintage keyboards, birdwatching, out on a 3-mile run, or making another McDonald’s run.
 
@@ -28,107 +28,127 @@ Away from my desk, you can find me restoring vintage keyboards, birdwatching, ou
 7. College Algorithms  
 8. College Data Science
 
-#### **Dept. of CSE, Pusan National University**, Busan, Republic of Korea (Class of '29, Expected graduation: Feb 2028)
+#### **Dept. of CSE, Pusan National University**, Busan, Republic of Korea (B.S. in CSE, AI Major, GPA: 4.15/4.50, Major: 4.19/4.50, Expected graduation: Feb 2028, Early Graduation)
 1. Data Structures  
 2. Computer Algorithms  
 3. Probabilities and Statistics  
 4. Engineering Linear Algebra  
-5. Machine Learning  
-6. Introduction to Computer Vision  
-7. Foundations of Generative AI  
-8. AI Programming  
-9. Introduction to Artificial Intelligence  
-10. Mathematics for Artificial Intelligence  
-11. (Current) Databases
-12. (Current) Software Engineering
-13. (Current) Data Analytics for Graphs
-14. (Current) Information Retrieval and Recommendation Systems
-15. (Current) Multimodal Deep Learning
-16. (Current) Artificial Intelligence Seminar
+5. Discrete Mathematics  
+6. System Software  
+7. Machine Learning  
+8. Introduction to Computer Vision  
+9. Foundations of Generative AI  
+10. AI Programming  
+11. Introduction to Artificial Intelligence  
+12. Mathematics for Artificial Intelligence  
+13. Databases  
+14. Software Engineering  
+15. Data Analytics for Graphs  
+16. Information Retrieval and Recommendation Systems  
+17. Multimodal Deep Learning  
+18. Artificial Intelligence Seminar  
+19. (Planned 2027, Graduate) Advanced Neural Networks, Advanced Computer Vision, Reinforcement Learning, NLP, Distributed Processing & GPU Programming, Advanced Mathematics for AI, Information Retrieval, Evolutionary Algorithms
 
-### **Projects & Leaderships**  
-1. **Robotics Club Lead Programmer** (Langley High School)  
-   Developed and tested code to control pneumatics and motors, enabling autonomous and driver-operated functions. Used Python, C++, and WPILib to optimize performance for competitions. Improved control and debugging processes by integrating into a system.  
-   <img src="img/projects/robotics/01-robot.jpg" width="160"> <!-- site-only <img src="img/projects/robotics/02-wiring.jpg" width="160"> <img src="img/projects/robotics/03-controller.jpg" width="160"> <img src="img/projects/robotics/04-team.jpg" width="160"> <img src="img/projects/robotics/05-arena.jpg" width="160"> <img src="img/projects/robotics/06-arena.jpg" width="160"> -->
+### **Publications**
+1. **Prosody-Aware Speech Representations for Emotion Recognition under Pragmatic Ambiguity** (Interspeech 2026)  
+   Co-authored with Yeonwoo Park (Hanyang University ERICA). Speech encoders such as Whisper are built for transcription, so they flatten the pitch and loudness that carry emotional intent. We injected pitch (F0) and energy into the shared hidden representation of a pretrained Whisper encoder. On a 59-class Korean emotion task this raised subset accuracy by 13.93%p, and on a new Pragmatic Ambiguity Resolution (PAR) benchmark of 1,000 Korean utterances, where the words alone don't settle the emotion, it gained 11.6%p and beat text-based GPT-4o mini.  
+   <img src="img/projects/interspeech/03-published.png" alt="First page of the paper" width="160"> <!-- site-only <img src="img/projects/interspeech/04-results.png" alt="Results: prosody injection vs. other speech and text models" width="160"> -->  
+   https://www.isca-archive.org/interspeech_2026/park26l_interspeech.pdf
 
-2. **CyberPatriot Club Vice President** (Langley High School)  
-   Led competition training, using CLI for cybersecurity challenges in CTF and Red vs. Blue events. Focused on system hardening, threat detection, and vulnerability mitigation.  
-   <img src="img/projects/cyberpatriot/01-terminal.jpg" width="160"> <!-- site-only <img src="img/projects/cyberpatriot/02-assembly.jpg" width="160"> <img src="img/projects/cyberpatriot/03-disassembly.png" width="160"> <img src="img/projects/cyberpatriot/04-workstation.jpg" width="160"> <img src="img/projects/cyberpatriot/05-scenario.jpg" width="160"> <img src="img/projects/cyberpatriot/06-notes.jpg" width="160"> <img src="img/projects/cyberpatriot/07-notes.jpg" width="160"> <img src="img/projects/cyberpatriot/08-notes.jpg" width="160"> <img src="img/projects/cyberpatriot/09-notes.jpg" width="160"> <img src="img/projects/cyberpatriot/10-score.jpg" width="160"> -->
-
-3. **AP Computer Science A Teacher Assistant** (Langley High School)  
-   Assisted Ms. Maria London in teaching, led lessons with substitutes, and created unit tests about Java's Object-Oriented programming methodologies.  
-   <img src="img/projects/apcsa-ta/04-lesson.jpg" width="160"> <!-- site-only <img src="img/projects/apcsa-ta/03-lunch-pear.jpg" width="160"> <img src="img/projects/apcsa-ta/02-pear-deck.jpg" width="160"> <img src="img/projects/apcsa-ta/01-pears.jpg" width="160"> -->
-
-4. **Summer Tech Internship** (Langley High School)  
-   Resolved technical issues, assisted with IT maintenance, and supported school-wide tech operations. Gained experience in troubleshooting & management on wireless networking.
-
-5. **AI Discussion Forum Mentor** (Deeplearning.AI)  
-   Engaged in discussions, troubleshooting framework issues, and mentoring peers. Deepened knowledge through collaborative problem resolution especially on TensorFlow.  
-   <img src="img/projects/dlai-mentor/01-onboarding.jpg" width="160">
-
-6. **Volunteer Data Scientist** (ENGin: Ukrainian Humanitarian/Educational Organization)  
-   Analyzed volunteer and student participation data for an international nonprofit. Provided insights to improve engagement and program effectiveness using R.  
-   <img src="img/projects/engin/06-student-words.png" alt="Why students join: most frequent words" width="160"> <!-- site-only <img src="img/projects/engin/03-lesson-plan.jpg" width="160"> <img src="img/projects/engin/04-level-by-age.png" alt="Interviewer-rated English level by age group" width="160"> <img src="img/projects/engin/05-self-vs-interviewer.png" alt="Self-rated vs. interviewer-rated level" width="160"> <img src="img/projects/engin/06-student-words.png" alt="Why students join: most frequent words" width="160"> <img src="img/projects/engin/07-volunteer-words.png" alt="Why volunteers join: most frequent words" width="160"> <img src="img/projects/engin/08-buddy-preference.png" alt="Preferred speaking-buddy gender, by student gender" width="160"> <img src="img/projects/engin/01-session.jpg" width="160"> <img src="img/projects/engin/02-class.jpg" width="160"> -->
-
-7. **Volunteer Data Scientist / Water Scorecard Reviewer** (Sierra Club Water Committee)  
-   Analyzed water data and reviewed Orange County’s water scorecard. Assessed conservation efforts, gaining experience in environmental data analysis and policy evaluation using R.  
-   <img src="img/projects/sierra-club/01-scorecard.png" alt="Water quality scorecard" width="160"> <!-- site-only <img src="img/projects/sierra-club/02-scorecard.png" alt="Water quality scorecard, continued" width="160"> -->
-
-8. **Summer Deep Learning Research Internship** (George Mason University)  
-   Conducted research on sockpuppet detection in Wikipedia, focusing on feature selection for automated systems under Dr. Mihai Boicu. Contributed to a systematic review, gaining experience in data analysis and fine-tuning pre-trained PyTorch models. Published the work to the student journal.  
-   <img src="img/projects/gmu/01-poster.jpg" width="160"> <!-- site-only <img src="img/projects/gmu/02-program.jpg" width="160"> <img src="img/projects/gmu/03-poster-session.jpg" width="160"> <img src="img/projects/gmu/04-poster-session.jpg" width="160"> -->  
+2. **Sockpuppet Detection in Wikipedia: Feature Selection and Systematic Review** (Journal of Student-Scientists' Research, 2023)  
+   Conducted under Dr. Mihai Boicu at George Mason University. Investigated automated sockpuppet detection on Wikipedia via feature selection, systematic review, and fine-tuning pre-trained PyTorch models.  
    https://doi.org/10.13021/jssr2023.3851
 
-9. **Summer Deep Learning Research Internship** (American University)  
-   Researched online sexism in sports under Dr. Maria Barouti. Analyzed data, selected features, and built a decision tree to develop a working detection model. Calculated the information gain to experiment which best describes sexism. Received scholarship during research and gained experience in designing machine learning models serving the humanities.  
-   <img src="img/projects/american-university/02-selection-letter.png" alt="Selection letter (personal details redacted)" width="160"> <!-- site-only <img src="img/projects/american-university/01-paper.jpg" width="160"> -->
+### **Projects & Leaderships**  
+1. **Undergraduate Research Intern (Remote)** (Dept. of CSE, Pusan National University, 2026)  
+   Advisor: Prof. Junsu Cho (Jun 2026 – Present). Conduct independent remote ML research with periodic advisor reviews to audit progress, refine hypotheses, and guide targeted literature reading.
+
+2. **Closed-Loop Multimodal Recaptioning** (Multimodal Deep Learning, Pusan National University, 2026)  
+   Built an image–text embedding comparison loop to select crops for missed visual details and verify unsupported phrases; distilled the iterative pipeline into a single Qwen2.5-VL pass with LoRA.
+
+3. **Korean OLMo 3 7B Adaptation (Ongoing)** (AI Developers Club, Pusan National University, 2026)  
+   Co-designing a 3-stage pipeline (Olmo-3-1025-7B: General Korean CPT → Regional CPT → Korean SFT) on 4×A100 80GB (PyTorch FSDP, 2,600 GPU-hr budget), including sequence-packing checks, Dolma2 vs. Korean tokenizer BPB ablations, 60:40/70:30 replay ablations, and forgetting/95% CI evaluation.
+
+4. **Books Listwise Recommender System** (IR & Recommendation Systems, Pusan National University, 2026)  
+   Drove research direction and experiment design for a team recommender placing 1st in the course competition (0.36873 private NDCG@20); analyzed why book cover images did not improve ranking.
+
+5. **TinyLoRA w/ Improved SVD & RL-Calibrated SFT** (Pusan National University, 2026)  
+   Swapped TinyLoRA's Truncated-SVD w/ other variants and experimented with them, conducted additional experiment of SFT-ing on RL initialized Fisher information SVD variant, which reproduced RL performance in the SFT.  
+   <img src="img/projects/tinylora/01-reward.jpg" width="160">  
+   https://github.com/cho104/TinyLoRA-RL-SVD
+
+6. **Provit: AI Document Authenticity Checker** (PNU × Upstage Document AI Challenge 2025)  
+   Built with one teammate as team Fried Pistachio. Provit checks whether an uploaded document has been forged, from a Streamlit web app or a Chrome extension. It looks at file hashes and EXIF metadata, image forensics (error level, noise and gradient analysis), OCR confidence from Upstage Document AI, and differences from PII-scrubbed templates of the same document type; Upstage's Solar LLM then weighs the evidence and explains its verdict.  
+   <img src="img/projects/provit/02-steps.png" alt="Analysis steps" width="160"> <!-- site-only <img src="img/projects/provit/03-verdict.png" alt="Final verdict with the LLM's justification" width="160"> <img src="img/projects/provit/04-extension.png" alt="Chrome extension: verifying an image from the web" width="160"> -->  
+   https://github.com/cho104/DAIC-Fried-Pistachio  <!-- site-only
+   [Slides: Provit](img/projects/provit/provit-slides.pdf) -->
+
+7. **AI Developers Club Vice President** (Pusan National University, 2026)  
+   Wrote and published two deep learning methodology review articles during my time in the research group. Presented some research and development trends during the seminars. Currently serving as the research group leader, the recommender system team mentor, and the vice president of the club since fall 2026.  
+   <img src="img/projects/aid/06-distillation-talk.jpg" alt="Presenting soft vs. hard-label distillation" width="160"> <!-- site-only <img src="img/projects/aid/01-presentation.jpg" width="160"> <img src="img/projects/aid/02-club.jpg" width="160"> <img src="img/projects/aid/04-trend-review-talk.jpg" alt="AI Trend Review seminar" width="160"> <img src="img/projects/aid/05-distillation-seminar.jpg" alt="November seminar: knowledge distillation" width="160"> <img src="img/projects/aid/03-gaussian-splatting.png" alt="From a research group column: point cloud and 3D Gaussian Splatting render" width="160"> -->  
+   https://github.com/cho104/AIResearchers  <!-- site-only
+   https://github.com/zeehy/AID_AI_PaperReview_Study  
+   https://velog.io/@aideveloper/25-1-AI-%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%94%A9-%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B2%B0%EC%82%B0-2511bt70
+   https://app.notion.com/p/aidpnu/30ef0e0d194f80ebb814df744ff2ad23  
+   [Slides: AI Trend Review](img/projects/aid/trend-review.pdf)  
+   [Slides: CLIP variants, DINO and distillation seminars](img/projects/aid/clip-dino-distillation-seminars.pdf)  
+   [Slides: On the Generalization of SFT (paper review)](img/projects/aid/sft-generalization-review.pdf) -->
+
+8. **AI Competition Organizer** (Pusan National University, 2026)  
+   Organized two AI competitions on campus photos in November 2026. In the AI mini Challenge, an individual contest, entrants trained an image classifier to tell the 6th Engineering Building from the IT Building, scored by log loss on a hidden private split; the organizers re-ran the winners' code to confirm their scores. In Track B of the PNU CSE AI·PS Challenge, teams detected campus buildings in photos, scored by mAP@0.5, starting from a baseline notebook.  
+   <img src="img/projects/ai-competitions/02-ai-ps-challenge.png" alt="2026 PNU CSE AI·PS Challenge, Track B: campus building detection" width="160"> <!-- site-only <img src="img/projects/ai-competitions/01-ai-mini-challenge.png" alt="2026 AI mini Challenge" width="160"> -->
+
+9. **PreeT: Expense Checker for Sole Proprietors** (Kakao Tech Campus, 2026)  
+   Front-end lead on a six-person team (PNU Team 4). Sole proprietors upload their card statements, and PreeT sorts every expense into deductible, not deductible or needs checking for income tax, citing the article of the Income Tax Act behind each call. A deterministic rule engine makes the decision, so the same input always gets the same answer; AI only suggests business categories and drafts new rule cards from the law through RAG. I built the front end with React 18, TypeScript, Vite and Tailwind CSS. The team won the Excellence Award at the Kakao Ideathon.  
+   <img src="img/projects/preet/01-banner.png" alt="PreeT" width="160"> <!-- site-only <img src="img/projects/preet/02-architecture.png" alt="Architecture: blue-green API and AI servers on AWS EC2" width="160"> -->  
+   https://github.com/kakaotechcampus-4/ktc4-pusan-4
 
 10. **U.S.A. Computing Olympiad Platinum Division** (USACO)  
     Achieved Platinum Division in USACO using C++ by solving complex algorithmic challenges. Enhanced problem solving skills in a competitive environment.  
     <img src="img/projects/usaco/01-code.jpg" width="160">
 
-11. **Deep Learning Research Bootcamp** (MODULABS)  
+11. **Deep Learning Research Bootcamp** (MODULABS, 2024)  
     Completed 2024 deep learning research bootcamp at MODULABS for about 6 months.
 
-12. **Prosody-Aware Speech Representations for Emotion Recognition under Pragmatic Ambiguity** (Interspeech 2026)  
-    Co-authored with Yeonwoo Park (Hanyang University ERICA). Speech encoders such as Whisper are built for transcription, so they flatten the pitch and loudness that carry emotional intent. We injected pitch (F0) and energy into the shared hidden representation of a pretrained Whisper encoder. On a 59-class Korean emotion task this raised subset accuracy by 13.93%p, and on a new Pragmatic Ambiguity Resolution (PAR) benchmark of 1,000 Korean utterances, where the words alone don't settle the emotion, it gained 11.6%p and beat text-based GPT-4o mini.  
-    <img src="img/projects/interspeech/03-published.png" alt="First page of the paper" width="160"> <!-- site-only <img src="img/projects/interspeech/04-results.png" alt="Results: prosody injection vs. other speech and text models" width="160"> -->  
-    https://www.isca-archive.org/interspeech_2026/park26l_interspeech.pdf
+12. **Summer Deep Learning Research Internship** (George Mason University, 2023)  
+    Conducted research on sockpuppet detection in Wikipedia, focusing on feature selection for automated systems under Dr. Mihai Boicu. Contributed to a systematic review, gaining experience in data analysis and fine-tuning pre-trained PyTorch models. Published the work to the student journal.  
+    <img src="img/projects/gmu/01-poster.jpg" width="160"> <!-- site-only <img src="img/projects/gmu/02-program.jpg" width="160"> <img src="img/projects/gmu/03-poster-session.jpg" width="160"> <img src="img/projects/gmu/04-poster-session.jpg" width="160"> -->  
+    https://doi.org/10.13021/jssr2023.3851
 
-13. **AI Developers Club Vice President** (Pusan National University)  
-    Wrote and published two deep learning methodology review articles during my time in the research group. Presented some research and development trends during the seminars. Currently serving as the research group leader, the recommender system team mentor, and the vice president of the club since fall 2026.  
-    <img src="img/projects/aid/06-distillation-talk.jpg" alt="Presenting soft vs. hard-label distillation" width="160"> <!-- site-only <img src="img/projects/aid/01-presentation.jpg" width="160"> <img src="img/projects/aid/02-club.jpg" width="160"> <img src="img/projects/aid/04-trend-review-talk.jpg" alt="AI Trend Review seminar" width="160"> <img src="img/projects/aid/05-distillation-seminar.jpg" alt="November seminar: knowledge distillation" width="160"> <img src="img/projects/aid/03-gaussian-splatting.png" alt="From a research group column: point cloud and 3D Gaussian Splatting render" width="160"> -->  
-    https://github.com/cho104/AIResearchers  <!-- site-only
-    https://github.com/zeehy/AID_AI_PaperReview_Study  
-    https://velog.io/@aideveloper/25-1-AI-%EB%85%BC%EB%AC%B8%EB%A6%AC%EB%94%A9-%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B2%B0%EC%82%B0-2511bt70
-    https://app.notion.com/p/aidpnu/30ef0e0d194f80ebb814df744ff2ad23  
-    [Slides: AI Trend Review](img/projects/aid/trend-review.pdf)  
-    [Slides: CLIP variants, DINO and distillation seminars](img/projects/aid/clip-dino-distillation-seminars.pdf)  
-    [Slides: On the Generalization of SFT (paper review)](img/projects/aid/sft-generalization-review.pdf) -->
+13. **Summer Deep Learning Research Internship** (American University, 2022–2023)  
+    Researched online sexism in sports under Dr. Maria Barouti. Analyzed data, selected features, and built a decision tree to develop a working detection model. Calculated the information gain to experiment which best describes sexism. Received scholarship during research and gained experience in designing machine learning models serving the humanities.  
+    <img src="img/projects/american-university/02-selection-letter.png" alt="Selection letter (personal details redacted)" width="160"> <!-- site-only <img src="img/projects/american-university/01-paper.jpg" width="160"> -->
 
-14. **TinyLoRA w/ Improved SVD & RL-Calibrated SFT** (Pusan National University)  
-    Swapped TinyLoRA's Truncated-SVD w/ other variants and experimented with them, conducted additional experiment of SFT-ing on RL initialized Fisher information SVD variant, which reproduced RL performance in the SFT.  
-    <img src="img/projects/tinylora/01-reward.jpg" width="160">  
-    https://github.com/cho104/TinyLoRA-RL-SVD
-
-15. **Apple Keyboard Restoration** (Personal)  
+14. **Apple Keyboard Restoration** (Personal)  
     Took a vintage Apple keyboard apart down to the plate, cleaned and serviced the switches and case, and rebuilt it as a Bluetooth-enabled keyboard!  
     <img src="img/projects/keyboard/01-desk.jpg" width="160"> <!-- site-only <img src="img/projects/keyboard/02-keys.jpg" width="160"> <img src="img/projects/keyboard/03-teardown.jpg" width="160"> <img src="img/projects/keyboard/04-plate.jpg" width="160"> <img src="img/projects/keyboard/07-switches.jpg" width="160"> -->
 
-16. **PreeT: Expense Checker for Sole Proprietors** (Kakao Tech Campus, 2026)  
-    Front-end lead on a six-person team (PNU Team 4). Sole proprietors upload their card statements, and PreeT sorts every expense into deductible, not deductible or needs checking for income tax, citing the article of the Income Tax Act behind each call. A deterministic rule engine makes the decision, so the same input always gets the same answer; AI only suggests business categories and drafts new rule cards from the law through RAG. I built the front end with React 18, TypeScript, Vite and Tailwind CSS. The team won the Excellence Award at the Kakao Ideathon.  
-    <img src="img/projects/preet/01-banner.png" alt="PreeT" width="160"> <!-- site-only <img src="img/projects/preet/02-architecture.png" alt="Architecture: blue-green API and AI servers on AWS EC2" width="160"> -->  
-    https://github.com/kakaotechcampus-4/ktc4-pusan-4
+15. **AI Discussion Forum Mentor** (Deeplearning.AI, 2021–2024)  
+    Engaged in discussions, troubleshooting framework issues, and mentoring peers. Deepened knowledge through collaborative problem resolution especially on TensorFlow.  
+    <img src="img/projects/dlai-mentor/01-onboarding.jpg" width="160">
 
-17. **Provit: AI Document Authenticity Checker** (PNU × Upstage Document AI Challenge 2025)  
-    Built with one teammate as team Fried Pistachio. Provit checks whether an uploaded document has been forged, from a Streamlit web app or a Chrome extension. It looks at file hashes and EXIF metadata, image forensics (error level, noise and gradient analysis), OCR confidence from Upstage Document AI, and differences from PII-scrubbed templates of the same document type; Upstage's Solar LLM then weighs the evidence and explains its verdict.  
-    <img src="img/projects/provit/02-steps.png" alt="Analysis steps" width="160"> <!-- site-only <img src="img/projects/provit/03-verdict.png" alt="Final verdict with the LLM's justification" width="160"> <img src="img/projects/provit/04-extension.png" alt="Chrome extension: verifying an image from the web" width="160"> -->  
-    https://github.com/cho104/DAIC-Fried-Pistachio  <!-- site-only
-    [Slides: Provit](img/projects/provit/provit-slides.pdf) -->
+16. **Volunteer Data Scientist** (ENGin: Ukrainian Humanitarian/Educational Organization, 2023–2024)  
+    Analyzed volunteer and student participation data for an international nonprofit. Provided insights to improve engagement and program effectiveness using R.  
+    <img src="img/projects/engin/06-student-words.png" alt="Why students join: most frequent words" width="160"> <!-- site-only <img src="img/projects/engin/03-lesson-plan.jpg" width="160"> <img src="img/projects/engin/04-level-by-age.png" alt="Interviewer-rated English level by age group" width="160"> <img src="img/projects/engin/05-self-vs-interviewer.png" alt="Self-rated vs. interviewer-rated level" width="160"> <img src="img/projects/engin/06-student-words.png" alt="Why students join: most frequent words" width="160"> <img src="img/projects/engin/07-volunteer-words.png" alt="Why volunteers join: most frequent words" width="160"> <img src="img/projects/engin/08-buddy-preference.png" alt="Preferred speaking-buddy gender, by student gender" width="160"> <img src="img/projects/engin/01-session.jpg" width="160"> <img src="img/projects/engin/02-class.jpg" width="160"> -->
 
-18. **AI Competition Organizer** (Pusan National University, 2026)  
-    Organized two AI competitions on campus photos in November 2026. In the AI mini Challenge, an individual contest, entrants trained an image classifier to tell the 6th Engineering Building from the IT Building, scored by log loss on a hidden private split; the organizers re-ran the winners' code to confirm their scores. In Track B of the PNU CSE AI·PS Challenge, teams detected campus buildings in photos, scored by mAP@0.5, starting from a baseline notebook.  
-    <img src="img/projects/ai-competitions/02-ai-ps-challenge.png" alt="2026 PNU CSE AI·PS Challenge, Track B: campus building detection" width="160"> <!-- site-only <img src="img/projects/ai-competitions/01-ai-mini-challenge.png" alt="2026 AI mini Challenge" width="160"> -->
+17. **Volunteer Data Scientist / Water Scorecard Reviewer** (Sierra Club Water Committee, 2023–2024)  
+    Analyzed water data and reviewed Orange County’s water scorecard. Assessed conservation efforts, gaining experience in environmental data analysis and policy evaluation using R.  
+    <img src="img/projects/sierra-club/01-scorecard.png" alt="Water quality scorecard" width="160"> <!-- site-only <img src="img/projects/sierra-club/02-scorecard.png" alt="Water quality scorecard, continued" width="160"> -->
+
+18. **Robotics Club Lead Programmer** (Langley High School, 2021–2024)  
+    Developed and tested code to control pneumatics and motors, enabling autonomous and driver-operated functions. Used Python, C++, and WPILib to optimize performance for competitions. Improved control and debugging processes by integrating into a system.  
+    <img src="img/projects/robotics/01-robot.jpg" width="160"> <!-- site-only <img src="img/projects/robotics/02-wiring.jpg" width="160"> <img src="img/projects/robotics/03-controller.jpg" width="160"> <img src="img/projects/robotics/04-team.jpg" width="160"> <img src="img/projects/robotics/05-arena.jpg" width="160"> <img src="img/projects/robotics/06-arena.jpg" width="160"> -->
+
+19. **CyberPatriot Club Vice President** (Langley High School, 2021–2024)  
+    Led competition training, using CLI for cybersecurity challenges in CTF and Red vs. Blue events. Focused on system hardening, threat detection, and vulnerability mitigation.  
+    <img src="img/projects/cyberpatriot/01-terminal.jpg" width="160"> <!-- site-only <img src="img/projects/cyberpatriot/02-assembly.jpg" width="160"> <img src="img/projects/cyberpatriot/03-disassembly.png" width="160"> <img src="img/projects/cyberpatriot/04-workstation.jpg" width="160"> <img src="img/projects/cyberpatriot/05-scenario.jpg" width="160"> <img src="img/projects/cyberpatriot/06-notes.jpg" width="160"> <img src="img/projects/cyberpatriot/07-notes.jpg" width="160"> <img src="img/projects/cyberpatriot/08-notes.jpg" width="160"> <img src="img/projects/cyberpatriot/09-notes.jpg" width="160"> <img src="img/projects/cyberpatriot/10-score.jpg" width="160"> -->
+
+20. **AP Computer Science A Teacher Assistant** (Langley High School, 2021–2024)  
+    Assisted Ms. Maria London in teaching, led lessons with substitutes, and created unit tests about Java's Object-Oriented programming methodologies.  
+    <img src="img/projects/apcsa-ta/04-lesson.jpg" width="160"> <!-- site-only <img src="img/projects/apcsa-ta/03-lunch-pear.jpg" width="160"> <img src="img/projects/apcsa-ta/02-pear-deck.jpg" width="160"> <img src="img/projects/apcsa-ta/01-pears.jpg" width="160"> -->
+
+21. **Summer Tech Internship** (Langley High School, 2021–2024)  
+    Resolved technical issues, assisted with IT maintenance, and supported school-wide tech operations. Gained experience in troubleshooting & management on wireless networking.
 
 ### **Honors**
 
