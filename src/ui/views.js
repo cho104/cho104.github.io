@@ -280,7 +280,6 @@ export function resumeBody(content, { photos: withPhotos = true } = {}) {
 export function resumeView(content) {
   const sheet = el(`<section class="resume paper-sheet" aria-label="Resume">
     <div class="resume-tools">
-      ${handLink({ href: '/resume/print', text: 'print / save', attrs: 'target="_blank" rel="noopener"' })}
       <span class="resume-pdf" hidden>${handLink({ href: '/resume.pdf', text: 'download PDF', attrs: 'download' })}</span>
     </div>
     ${resumeBody(content)}
